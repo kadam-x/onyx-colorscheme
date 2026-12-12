@@ -1,4 +1,4 @@
-![onyx](onyx-logo.png)
+![onyx](logo.svg)
 
 > A modern, yet retro, medium-contrast dark colorscheme for Neovim featuring muted plum reds, vibrant mint greens, and crisp blues. Natively optimized for terminal transparency adapting to your favorite terminal's background color.
 
